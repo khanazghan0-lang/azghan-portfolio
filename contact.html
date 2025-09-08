@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azghan Ahmed Khan — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Azghan<span>Ahmed</span>Khan</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="services.html">Services</a>
+        <button class="nav-portfolio" data-open-portfolio>Portfolio</button>
+        <a class="btn small" href="contact.html">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </header>
+  <main class="page">
+
+<section class="section">
+  <div class="container narrow">
+    <h2>Contact</h2>
+    <p class="muted">Let’s connect! Feel free to reach out for collaborations, projects, or any creative ideas.</p>
+    <ul class="socials">
+      <!-- TODO: Replace the # with your actual profile links -->
+      <li><a class="link" href="https://www.behance.net/gallery/230343243/Azghan-Ahmad-Khan-2025-Portfolio-Graphic-Designer" target="_blank" rel="noopener">Behance</a></li>
+      <li><a class="link" href="mailto:broazghn@gmail.com">Email</a></li>
+    </ul>
+    <div class="cta-row">
+      <a class="btn" href="index.html">Back to Home</a>
+      <button class="btn ghost" data-open-portfolio>Open Behance</button>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Azghan Ahmed Khan — All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Portfolio Modal (Behance Embed) -->
+  <div class="modal" id="portfolioModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="portfolioTitle">
+      <button class="modal-close" data-close-modal>&times;</button>
+      <h3 id="portfolioTitle">Portfolio — Behance</h3>
+      <div class="modal-body portfolio-embed">
+        <!-- Behance embed iframe -->
+        <iframe src="https://www.behance.net/embed/project/230343243?ilo0=1" height="480" width="720" allowfullscreen loading="lazy" frameborder="0" allow="clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p class="embed-alt">
+          If the embed doesn't load, <a class="link" target="_blank" rel="noopener" href="https://www.behance.net/gallery/230343243/Azghan-Ahmad-Khan-2025-Portfolio-Graphic-Designer">open on Behance</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skill Details Modal -->
+  <div class="modal" id="skillModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="skillTitle">
+      <button class="modal-close" data-close-modal>&times;</button>
+      <h3 id="skillTitle">Skill</h3>
+      <div class="modal-body">
+        <p id="skillDesc">Details about the selected skill will appear here.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
